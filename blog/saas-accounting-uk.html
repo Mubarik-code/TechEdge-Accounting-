@@ -363,12 +363,14 @@ document.getElementById('ham').addEventListener('click',function(){document.getE
  .te-mbar a{flex:1;text-align:center;font-weight:700;font-size:.88rem;padding:.8rem .5rem;border-radius:8px;text-decoration:none}
  .te-mbar .b1{background:#1a5cff;color:#fff}.te-mbar .b2{background:rgba(255,255,255,.1);color:#fff}
  .te-mbar .b3{background:#25D366;color:#fff}
-.te-wa{display:none}
-@media(min-width:961px){.te-wa{display:flex;position:fixed;right:22px;bottom:22px;z-index:999;align-items:center;gap:.5rem;background:#25D366;color:#fff;font-weight:700;font-size:.9rem;padding:.8rem 1.1rem;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.2);text-decoration:none}}
  body{padding-bottom:72px}
 }
 </style>
 <div class="te-mbar"><a class="b1" href="https://calendly.com/mubarik-techedgeaccounting/30min" target="_blank" rel="noopener">Book a free call</a><a class="b2" href="tel:02045690422">Call</a><a class="b3" href="https://wa.me/447356635000?text=Hi%20TechEdge%2C%20I%27d%20like%20some%20help%20with%20my%20accounts." target="_blank" rel="noopener" onclick="if(window.gtag)gtag('event','whatsapp_click')">WhatsApp</a></div>
+<style>
+.te-wa{display:none}
+@media(min-width:769px){.te-wa{display:flex;position:fixed;right:22px;bottom:22px;z-index:999;align-items:center;gap:.5rem;background:#25D366;color:#fff;font-weight:700;font-size:.9rem;padding:.8rem 1.1rem;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.2);text-decoration:none}}
+</style>
 <a class="te-wa" href="https://wa.me/447356635000?text=Hi%20TechEdge%2C%20I%27d%20like%20some%20help%20with%20my%20accounts." target="_blank" rel="noopener" onclick="if(window.gtag)gtag('event','whatsapp_click')" aria-label="Chat on WhatsApp">WhatsApp us</a>
 <script>
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
