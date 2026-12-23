@@ -3,7 +3,7 @@
 > London accountants for technology companies, SaaS founders, Amazon and Shopify sellers, startups and UK SMEs. Fixed monthly fees, Xero-based bookkeeping, and a qualified ACCA accountant (Mubarik Mohamed) on every account.
 
 ## Who we help
-- Technology companies and SaaS founders: bookkeeping, management accounts, R&D-aware year-end, corporation tax
+- Technology companies and SaaS founders: bookkeeping, management accounts, year-end accounts, corporation tax
 - Amazon FBA and Shopify sellers: settlement reconciliation (A2X / Link My Books into Xero), UK VAT, EU OSS, Amazon fee VAT
 - Startups and limited companies: incorporation, payroll, VAT registration, year-end accounts, CT600
 - Sole traders and landlords: Self Assessment, Making Tax Digital for Income Tax quarterly updates
@@ -33,6 +33,8 @@
 - [Amazon VAT for UK sellers: registration, seller fees and returns](https://techedgeaccounting.com/blog/amazon-vat-uk-sellers.html)
 - [Shopify payouts in Xero: clearing accounts, A2X / Link My Books, VAT on Shopify fees](https://techedgeaccounting.com/blog/shopify-payouts-xero-uk.html)
 - [SaaS revenue recognition UK: annual plans, deferred income, VAT tax points](https://techedgeaccounting.com/blog/saas-revenue-recognition-uk.html)
+- [Accountant for an online business UK: payouts, stock, VAT across channels, fixed fees](https://techedgeaccounting.com/blog/accountant-for-online-business-uk.html)
+- [Accounting for technology companies UK: revenue recognition, VAT on overseas software sales, investor reporting](https://techedgeaccounting.com/blog/accounting-for-technology-companies-uk.html)
 - [Fintech accountants in London: VAT on exempt financial services, management accounts](https://techedgeaccounting.com/fintech-accountant-london.html)
 - [Startup accountants](https://techedgeaccounting.com/startup-accountant.html)
 - [SME accountants](https://techedgeaccounting.com/sme-accountant.html)
